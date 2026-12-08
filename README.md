@@ -1,5 +1,5 @@
-# Ex.No:06 JavaScript Calculator
-## Date:
+# EX NO 06 - JavaScript Calculator
+## Date: 08/12/2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -19,13 +19,111 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
+```
+//simple_calc.html
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .calc {
+            width: 280px;
+            margin: 100px auto;
+            padding: 20px;
+            border: 1.5px solid #333;
+            background-color: #fff;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 24px;
+        }
+
+        #cal {
+            width: 95%;
+            height: 40px;
+            margin-bottom: 10px;
+            font-size: 20px;
+            text-align: right;
+        }
+
+        input[type="button"] {
+            width: 60px;
+            height: 50px;
+            margin: 3px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        input[value="="] {
+            background-color: green;
+        }
+
+        input[value="C"] {
+            background-color: red;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>PUKAZH GNANA VAENDHAR J (26019545)</h1>
+    <h2>Simple Calculator</h2>
+
+    <div class="calc">
+        <input type="text" id="cal" readonly>
+
+        <div>
+            <input type="button" value="1" onclick="cal.value+='1'">
+            <input type="button" value="2" onclick="cal.value+='2'">
+            <input type="button" value="3" onclick="cal.value+='3'">
+            <input type="button" value="+" onclick="cal.value+='+'">
+        </div>
+
+        <div>
+            <input type="button" value="4" onclick="cal.value+='4'">
+            <input type="button" value="5" onclick="cal.value+='5'">
+            <input type="button" value="6" onclick="cal.value+='6'">
+            <input type="button" value="-" onclick="cal.value+='-'">
+        </div>
+
+        <div>
+            <input type="button" value="7" onclick="cal.value+='7'">
+            <input type="button" value="8" onclick="cal.value+='8'">
+            <input type="button" value="9" onclick="cal.value+='9'">
+            <input type="button" value="*" onclick="cal.value+='*'">
+        </div>
+
+        <div>
+            <input type="button" value="0" onclick="cal.value+='0'">
+            <input type="button" value="=" onclick="cal.value=eval(cal.value)">
+            <input type="button" value="C" onclick="cal.value=''">
+            <input type="button" value="/" onclick="cal.value+='/'">
+        </div>
+    </div>
+
+</body>
+</html>
+```
 
 ## OUTPUT
 
+calculator/Screenshot (72).png
+
+calculator/Screenshot (73).png
 
 ## RESULT
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
-
-

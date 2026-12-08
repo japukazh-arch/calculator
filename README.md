@@ -120,9 +120,9 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## OUTPUT
 
-calculator/Screenshot (72).png
+<img width="1920" height="1080" alt="Screenshot (72)" src="https://github.com/user-attachments/assets/c26529e1-78df-4e0e-a537-4c66ed611293" />
 
-calculator/Screenshot (73).png
+<img width="1920" height="1080" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/a6db9d27-cbe7-415f-b4b9-f6d9efc80210" />
 
 ## RESULT
 
